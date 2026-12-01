@@ -7,7 +7,7 @@ import {
 } from "@tanstack/react-query";
 async function Notes() {
   const queryClient = new QueryClient();
-  await queryClient.query({
+  await queryClient.prefetchQuery({
     queryKey: ["notes", 1, ""],
     queryFn: () => fetchNotes({ page: 1, search: "" }),
   });

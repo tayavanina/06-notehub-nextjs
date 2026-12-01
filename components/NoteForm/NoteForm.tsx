@@ -20,7 +20,6 @@ const Schema = Yup.object().shape({
 
 interface NoteFormProps {
   onClose: () => void;
-  onSuccess: () => void;
 }
 const initialValues: CreateNoteType = {
   title: "",

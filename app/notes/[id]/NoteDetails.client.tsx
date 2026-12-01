@@ -6,7 +6,7 @@ import css from "./NoteDetails.module.css";
 function NoteDetailsClient() {
   const { id } = useParams<{ id: string }>();
   const { data, isLoading, isError, isSuccess } = useQuery({
-    queryKey: ["noteId", id],
+    queryKey: ["note", id],
     queryFn: () => fetchNoteById(id),
     refetchOnMount: false,
   });

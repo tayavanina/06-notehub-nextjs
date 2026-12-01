@@ -11,8 +11,8 @@ type Props = {
 const NoteDetails = async ({ params }: Props) => {
   const { id } = await params;
   const queryClient = new QueryClient();
-  await queryClient.query({
-    queryKey: ["noteId", id],
+  await queryClient.prefetchQuery({
+    queryKey: ["note", id],
     queryFn: () => fetchNoteById(id),
   });
 
