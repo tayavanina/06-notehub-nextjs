@@ -20,7 +20,11 @@ export const metadata: Metadata = {
   description: "Welcome to NoteHub",
 };
 
-export default function RootLayout(children: React.ReactNode) {
+type Props = {
+  children: React.ReactNode;
+};
+
+export default function RootLayout({ children }: Props) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
       <body>

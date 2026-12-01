@@ -74,10 +74,7 @@ function NotesClient() {
 
         {isModalOpen && (
           <Modal onClose={() => setIsModalOpen(false)}>
-            <NoteForm
-              onClose={() => setIsModalOpen(false)}
-              onSuccess={() => setIsModalOpen(false)}
-            />
+            <NoteForm onClose={() => setIsModalOpen(false)} />
           </Modal>
         )}
       </div>
